@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Podmotto — Enable AI voice for your podcast</title>
-<meta name="description" content="Podcast creators: opt in to Podmotto's high-quality AI voice. We verify ownership via the owner email published in your RSS feed.">
+<title>Podmotto — Enable high-quality voice for your podcast</title>
+<meta name="description" content="Podcast creators: opt in to Podmotto's high-quality voice. We verify ownership via the owner email published in your RSS feed.">
 <link rel="canonical" href="https://hirosiss.github.io/podmotto-web/optin.html">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Podmotto">
-<meta property="og:title" content="Podmotto — Enable AI voice for your podcast">
-<meta property="og:description" content="Podcast creators: opt in to Podmotto's high-quality AI voice. We verify ownership via the owner email published in your RSS feed.">
+<meta property="og:title" content="Podmotto — Enable high-quality voice for your podcast">
+<meta property="og:description" content="Podcast creators: opt in to Podmotto's high-quality voice. We verify ownership via the owner email published in your RSS feed.">
 <meta property="og:url" content="https://hirosiss.github.io/podmotto-web/optin.html">
 <meta property="og:image" content="https://hirosiss.github.io/podmotto-web/og-icon.png">
 <meta name="twitter:card" content="summary">
@@ -48,7 +48,7 @@
 <body>
 <div class="wrap">
   <h1>Bring your podcast to the world</h1>
-  <p class="sub">Opt in to Podmotto's high-quality AI voice so listeners can hear your show in their own language. We confirm you're the owner using the email published in your feed — nothing is shared without your consent.</p>
+  <p class="sub">Opt in to Podmotto's high-quality voice so listeners can hear your show in their own language. We confirm you're the owner using the email published in your feed — nothing is shared without your consent.</p>
 
   <div class="card">
     <label for="rss">Your podcast RSS feed URL <span style="font-weight:400;color:var(--muted)">(or Apple Podcasts link)</span></label>
@@ -57,7 +57,7 @@
     <ol class="steps" style="margin-top:18px">
       <li>We read the owner email in your feed (<code>&lt;itunes:owner&gt;</code>).</li>
       <li>We email a confirmation link to that address.</li>
-      <li>Click the link to enable high-quality AI voice for your show.</li>
+      <li>Click the link to enable high-quality voice for your show.</li>
     </ol>
   </div>
 
@@ -87,7 +87,7 @@
       if (data.ok) {
         result.innerHTML = '<span class="ok">Done!</span> We sent a confirmation link to <b>' +
           (data.email_masked || "the owner address in your feed") +
-          '</b>. Click it to finish enabling AI voice.' +
+          '</b>. Click it to finish enabling high-quality voice.' +
           (data.in_catalog ? "" : "<br><br><small>Note: your show isn't in Podmotto's catalog yet — we'll enable it as soon as it appears.</small>");
       } else if (data.error === "no_owner_email") {
         result.innerHTML = '<span class="err">' + data.message + '</span>';
