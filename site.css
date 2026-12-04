@@ -53,6 +53,8 @@ nav{position:static; background:var(--bg); border-bottom:1px solid var(--line);}
          color:var(--green); margin-bottom:22px;}
 h1{font-size:clamp(34px,5vw,56px); line-height:1.08; font-weight:500;
    letter-spacing:-0.025em; margin:0 auto 24px; max-width:18ch;}
+/* Japanese headline is 14 full-width chars: keep it on one line (size scales with viewport) */
+h1:lang(ja){font-size:clamp(22px,6vw,52px); max-width:none; white-space:nowrap;}
 .lede{font-size:clamp(17px,2.2vw,21px); color:var(--muted); max-width:48ch;
       margin:0 auto 36px;}
 .cta-row{display:flex; gap:12px; justify-content:center; flex-wrap:wrap;}
@@ -62,6 +64,22 @@ h1{font-size:clamp(34px,5vw,56px); line-height:1.08; font-weight:500;
 
 /* ---- Device mock ---- */
 .shot{margin:64px auto 0; max-width:960px;}
+.phones{display:flex; justify-content:center; gap:20px; align-items:flex-start;}
+.phones img,.phone img{display:block; width:100%; height:auto; border-radius:28px;
+    border:1px solid var(--line); box-shadow:0 18px 40px rgba(0,0,0,.10);}
+.phones img{max-width:270px;}
+.phones img:nth-child(2){margin-top:28px;}
+.phone{max-width:290px; margin:0 auto;}
+@media(max-width:820px){ .phones{gap:10px;} .phones img{max-width:31%;} .phones img:nth-child(2){margin-top:14px;} }
+.stack{position:relative; max-width:400px; margin:0 auto; padding:0 130px 96px 0;}
+.stack img{display:block; width:100%; height:auto; border-radius:26px; border:1px solid var(--line);
+    box-shadow:0 18px 40px rgba(0,0,0,.14);}
+.stack img:not(:last-child){position:absolute; width:calc(100% - 130px);}
+.stack img:nth-child(1){top:84px; left:130px; transform:rotate(5deg);}
+.stack img:nth-child(2){top:42px; left:66px; transform:rotate(2.5deg);}
+.stack img:nth-child(3){position:relative; z-index:2;}
+@media(max-width:820px){ .stack{max-width:320px; padding-right:90px;} .stack img:not(:last-child){width:calc(100% - 90px);}
+  .stack img:nth-child(1){left:90px;} .stack img:nth-child(2){left:46px;} }
 .ph{border:1px solid var(--line); border-radius:18px; background:var(--panel);
     aspect-ratio:16/9; display:flex; align-items:center; justify-content:center;
     color:var(--faint); font-size:14px; text-align:center; padding:24px;}
@@ -153,3 +171,7 @@ footer{border-top:1px solid var(--line); padding:48px 0;}
 a:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid var(--green); outline-offset:3px; border-radius:4px;}
 @media(prefers-reduced-motion:reduce){ html{scroll-behavior:auto;} *{transition:none !important;} }
 @media print{ nav,.cta-row,.ph{display:none;} body{color:#000;} a{text-decoration:underline;} }
+
+.nav-links .lang{border:1px solid var(--line); border-radius:999px; padding:4px 12px; font-size:13px;}
+
+.phones.duo{gap:16px;} .phones.duo img{max-width:240px;} .phones.duo img:nth-child(2){margin-top:36px;}
